@@ -6,10 +6,9 @@ In de demovideo wordt gebruik gemaakt van details en summary, die ga ik ook gebr
 Hier kan je zien dat veel browsers dit supporten daarom gaan we dit ook gebruiken.
 ![Screenshot 2024-04-01 140119](https://github.com/RubenErhardt/progressive-enhancement/assets/144007147/0d09335d-977f-4777-8f9c-bb51b4502d74)
 
-
-
 ## Ontwerpen
 ### Breakdownschets FAQ
+![IMG_6500](https://github.com/RubenErhardt/progressive-enhancement/assets/144007147/b9f5ecaa-1f7f-40e5-ad11-db5f6d1cb679)
 
 ## Bouwen
 ### Laag 1 
@@ -59,3 +58,8 @@ Nu ik de breakdownschets heb gemaakt, kunnen we heel gemakkelijk deze code in HT
 ```
 
 ## Testen
+### Test Laag 1 
+Laten we nu in verschillende browsers deze HTML testen. Ik ga dit testen in chrome, firefox en internet explorer.
+https://github.com/RubenErhardt/progressive-enhancement/assets/144007147/009cec96-6433-4f5c-9c7d-b906052b0a6d
+
+
