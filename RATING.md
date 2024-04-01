@@ -194,4 +194,6 @@ https://github.com/RubenErhardt/progressive-enhancement/assets/144007147/3fb9f95
 ### Laag 3 
 https://github.com/RubenErhardt/progressive-enhancement/assets/144007147/cb580417-812f-46f1-b869-93bf19effda1
 
+Ik heb elke laag individueel in de browser getest, er zijn geen dingen die opvallen alle 3 de lagen werken bij de verschillende browsers.
+
 
