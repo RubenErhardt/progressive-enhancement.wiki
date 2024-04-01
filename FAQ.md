@@ -1,0 +1,61 @@
+## Analyse
+
+Een FAQ staat voor "Frequently Asked Questions" (Veelgestelde Vragen). Het is een sectie op een website of in een app die bedoeld is om veelvoorkomende vragen van gebruikers te beantwoorden en om hen te helpen bij het vinden van informatie zonder dat ze contact hoeven op te nemen met de klantenservice of ondersteuning. De core functionaliteit is dus het laten zien van antwoorden op veelgestelde vragen die mensen hebben.
+
+In de demovideo wordt gebruik gemaakt van details en summary, die ga ik ook gebruiken om zo een soort basic FAQ te maken waar je alleen HTML voor nodig hebt. Geen CSS of JS komt hier aan te pas. Deze zal dan ook altijd werken (op de meeste browsers) 
+Hier kan je zien dat veel browsers dit supporten daarom gaan we dit ook gebruiken.
+![Screenshot 2024-04-01 140119](https://github.com/RubenErhardt/progressive-enhancement/assets/144007147/0d09335d-977f-4777-8f9c-bb51b4502d74)
+
+
+
+## Ontwerpen
+### Breakdownschets FAQ
+
+## Bouwen
+### Laag 1 
+Nu ik de breakdownschets heb gemaakt, kunnen we heel gemakkelijk deze code in HTML maken.
+
+```HTML
+<body>
+		<h1>Veelgestelde vragen</h1>
+		<details>
+			<summary>
+				Wat is frontend development?
+			</summary>
+			<p>
+				Een frontend developer ontwerpt en bouwt websites in HTML, CSS en JavaScript. Deze frontend talen leer je bij
+				ons, je hebt dus geen voorkennis nodig
+			</p>
+		</details>
+		
+		<details>
+			<summary>
+				Moet ik al kunnen coderen?
+			</summary>
+			<p>
+				Nee, je hebt helemaal geen voorkennis nodig om te beginnen aan deze opleiding, we kunnen je alles leren! Als je
+				wel al voorkennis hebt, is dat alleen maar goed, dan kunnen we je helpen je skills te verbeteren en te verdiepen
+				in de stof.
+			</p>
+		</details>
+		
+		<details>
+			<summary>
+				Wat is een Associate Degree?
+			</summary>
+			<p>
+				Een Associate degree-opleiding is een tweejarige hbo-opleiding op niveau 5. Een Ad slaat een brug tussen het
+				mbo-4 (niveau 4) en een hbo-bachelor (niveau 6). Met een Associate degree kies je voor een praktijkgerichte
+				hbo-opleiding; je wordt opgeleid voor een beroep dat aansluit bij de praktijk. In dit geval word je opgeleid tot
+				‘frontend designer/developer' of kortweg ‘frontender’. Frontenders ontwerpen en maken interactieve,
+				toegankelijke toepassingen voor het web. Frontenders werken binnen het gebied van software development,
+				interactieontwerp en digitaal visueel ontwerp.
+				Na afronding van deze tweejarige hbo-opleiding, krijg je een wettelijk erkend hbo-diploma met de graad Associate
+				degree. Met dit Ad-diploma kun je direct aan de slag in het werkveld of doorstromen naar de bacheloropleiding
+				Communication and Multimedia Design (CMD).
+			</p>
+		</details>
+	</body>
+```
+
+## Testen
