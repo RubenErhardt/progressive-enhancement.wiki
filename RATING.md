@@ -4,7 +4,10 @@ Het "rating component" is een onderdeel van een website of app waarmee gebruiker
 Ik ga gebruik maken van SVG's 
 ![Screenshot 2024-04-01 155835](https://github.com/RubenErhardt/progressive-enhancement/assets/144007147/030bf0b3-0cc8-4382-a1a0-8f78517e3dca)
 
-Ik kan ook gebruik maken van checkbox en labels
+Ik kan ook gebruik maken van checkbox en labels, deze zijn goed te gebruiken in verschillende browsers. 
+![Screenshot 2024-04-01 171828](https://github.com/RubenErhardt/progressive-enhancement/assets/144007147/e5b1ab39-f922-4ae1-af05-f8d486ddfb2e)
+![Screenshot 2024-04-01 171751](https://github.com/RubenErhardt/progressive-enhancement/assets/144007147/dc340e72-2a32-490c-8640-1cc4a45c4047)
+
 
 
 ## Ontwerpen
@@ -179,6 +182,8 @@ We kunnen hier javascript bij toevoegen zodat het beter werkt
 ```
 
 ## Testen
+
+Laten we nu in verschillende browsers deze HTML testen. Ik ga dit testen in chrome, firefox en internet explorer
 ### Laag 1
 https://github.com/RubenErhardt/progressive-enhancement/assets/144007147/1787863e-3ada-41d5-b6c8-e1f23f8ee814
 
