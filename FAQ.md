@@ -60,6 +60,7 @@ Nu ik de breakdownschets heb gemaakt, kunnen we heel gemakkelijk deze code in HT
 ## Testen
 ### Test Laag 1 
 Laten we nu in verschillende browsers deze HTML testen. Ik ga dit testen in chrome, firefox en internet explorer.
-https://github.com/RubenErhardt/progressive-enhancement/assets/144007147/009cec96-6433-4f5c-9c7d-b906052b0a6d
+[Test Laag 1 ](https://github.com/RubenErhardt/progressive-enhancement/assets/144007147/02fc3280-b5ee-405c-be00-863f59633fdf)
+
 
 
