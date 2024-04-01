@@ -98,6 +98,7 @@ Je kan de sterren ook zien als een soort checkbox. Dan krijg je dit effect
 
 ### Laag 3
 We kunnen hier javascript bij toevoegen zodat het beter werkt
+```
 <!DOCTYPE html>
 <html>
 <head>
