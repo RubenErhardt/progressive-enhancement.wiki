@@ -8,10 +8,10 @@ Ik kan ook gebruik maken van checkbox en labels, deze zijn goed te gebruiken in 
 ![Screenshot 2024-04-01 171828](https://github.com/RubenErhardt/progressive-enhancement/assets/144007147/e5b1ab39-f922-4ae1-af05-f8d486ddfb2e)
 ![Screenshot 2024-04-01 171751](https://github.com/RubenErhardt/progressive-enhancement/assets/144007147/dc340e72-2a32-490c-8640-1cc4a45c4047)
 
-
-
 ## Ontwerpen
 ### Breakdownschets Rating
+![IMG_6503](https://github.com/RubenErhardt/progressive-enhancement/assets/144007147/95288f7c-c04a-419f-b164-2283610ebc59)
+
 
 ## Bouwen
 ### Laag 1 
