@@ -264,6 +264,9 @@ Laten we nu in verschillende browsers deze HTML testen. Ik ga dit testen in chro
 Werkt top in alle 3 de browsers weer, hier is een filmpje: 
 https://github.com/RubenErhardt/progressive-enhancement/assets/144007147/3953cdc2-4aa5-48fc-bf82-f317982363f3
 
+### Test Laag 3
+Alles werkt naar behoren op verschillende browsers, ik heb ook alleen maar HTML en CSS gebruikt waardoor er weinig problemen zullen zijn.
+
 
 
 
