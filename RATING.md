@@ -6,6 +6,7 @@ Ik ga gebruik maken van SVG's
 
 
 ## Ontwerpen
+### Breakdownschets Rating
 
 ## Bouwen
 ### Laag 1 
