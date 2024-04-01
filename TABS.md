@@ -2,6 +2,7 @@
 Dit component zijn tabbladen die het mogelijk maken om tussen verschillende secties van inhoud te navigeren door te klikken op de koppen. De core functionaliteit is het tonen en verbergen van de bijbehorende inhoud wanneer een tabblad wordt geselecteerd. Het maakt gebruik van HTML-linken voor de tabbladkoppen en sectie-elementen voor de inhoud. Dit biedt een eenvoudige manier voor gebruikers om door verschillende delen van informatie te navigeren op één pagina. Ik wil gebruik maken van summary en details weer. Dit lijkt me een slimme manier om dit op te lossen zodat je alleen HTML nodig hebt.
 
 ## Ontwerpen
+![IMG_6502](https://github.com/RubenErhardt/progressive-enhancement/assets/144007147/b21328c3-c1d2-4e36-8ed9-73948edb1509)
 
 ## Bouwen
 ### Laag 1 
