@@ -101,6 +101,28 @@ Dit component zijn tabbladen die het mogelijk maken om tussen verschillende sect
 </html>
 ```
 
+### Laag 2 
+```CSS
+	.tabbladen{
+		display: flex;
+		flex-wrap: wrap;
+		gap: 20px;
+	}
+
+    .tabbladen summary {
+        list-style-type: none;
+        font-weight: bold;
+        cursor: pointer;
+        padding: 5px; /* Voeg wat padding toe voor betere klikbaarheid */
+        border: 1px solid transparent; /* Standaard een transparante rand */
+    }
+
+	details{
+		outline: 0.1em solid black;
+	}
+```
+Het is me niet gelukt om verdere dingen met css alleen te doen. Dit zorgt eerlijk gezegd ook voor veel issues. 
+
 ## Testen
 ### Laag 1 
 
