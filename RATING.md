@@ -183,4 +183,6 @@ https://github.com/RubenErhardt/progressive-enhancement/assets/144007147/1787863
 https://github.com/RubenErhardt/progressive-enhancement/assets/144007147/3fb9f95d-29c4-49c6-81f3-7ec88b5dc9a7
 
 ### Laag 3 
+https://github.com/RubenErhardt/progressive-enhancement/assets/144007147/cb580417-812f-46f1-b869-93bf19effda1
+
 
