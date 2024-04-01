@@ -4,6 +4,8 @@ Het "rating component" is een onderdeel van een website of app waarmee gebruiker
 Ik ga gebruik maken van SVG's 
 ![Screenshot 2024-04-01 155835](https://github.com/RubenErhardt/progressive-enhancement/assets/144007147/030bf0b3-0cc8-4382-a1a0-8f78517e3dca)
 
+Ik kan ook gebruik maken van checkbox en labels
+
 
 ## Ontwerpen
 ### Breakdownschets Rating
@@ -77,7 +79,7 @@ Je kan de sterren ook zien als een soort checkbox. Dan krijg je dit effect
 </head>
 <body>
     <h1>Rating</h1>
-    <form method="post" class="rating-form">
+    <form method="post">
         <input type="checkbox" class="star" id="star1">
         <label for="star1"></label>
 
@@ -131,7 +133,7 @@ We kunnen hier javascript bij toevoegen zodat het beter werkt
 </head>
 <body>
     <h1>Rating</h1>
-    <form method="post" class="rating-form">
+    <form method="post">
         <input type="checkbox" class="star" id="star1" onclick="fillStars(1)">
         <label for="star1"></label>
 
