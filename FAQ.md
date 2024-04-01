@@ -173,6 +173,87 @@ details[open] summary::before {
 	</body>
 ```
 
+### Laag 3 
+```HTML
+details {
+    margin-top: 1em;
+}
+
+summary {
+    font-weight: bold;
+    cursor: pointer;
+    outline: 2px solid black;
+    padding: 15px 10px;
+    padding-left: 30px;
+    border-radius: 8px; /* Border-radius alleen toepassen op summary */
+    color: black;
+    width: 250px;
+    list-style: none;
+    position: relative;
+    background-color: #fff; /* Standaard achtergrondkleur van de samenvatting */
+}
+
+p {
+    font-weight: bold;
+	border-radius: 8px;
+	padding: 20px 20px 20px 20px;
+    margin: 0; /* Voeg dit toe om de standaardmarges van het p-element te verwijderen */
+}
+
+summary::before {
+    content: '+';
+    position: absolute;
+    left: 0;
+    top: 0;
+    margin-top: 8px;
+    margin-left: 10px;
+    font-size: 1.5em;
+}
+
+details[open] summary::before {
+    content: '\2715';
+    font-size: 1em;
+    margin-top: 15px;
+}
+
+.Vraag-1[open] summary,
+.Vraag-1[open] p {
+    background-color: #a675f5; /* Achtergrondkleur voor Vraag 1 */
+    outline: none;
+    position: relative; /* Zorg ervoor dat pseudo-element relatief is aan de samenvatting */
+    z-index: 1; /* Zet samenvatting bovenop pseudo-element */
+    max-width: 500px; /* Geef afgeronde hoeken aan */
+    margin: 0; /* Voeg dit toe om de standaardmarges van het p-element te verwijderen */
+}
+
+.Vraag-2[open] summary,
+.Vraag-2[open] p {
+    background-color: #66e5bf; /* Achtergrondkleur voor Vraag 2 */
+    max-width: 500px;
+    outline: none;
+    margin: 0; /* Voeg dit toe om de standaardmarges van het p-element te verwijderen */
+}
+
+.Vraag-3[open] summary,
+.Vraag-3[open] p {
+    background-color: #fffc86; /* Achtergrondkleur voor Vraag 3 */
+    outline: none;
+    max-width: 500px; /* Geef afgeronde hoeken aan */
+    margin: 0; /* Voeg dit toe om de standaardmarges van het p-element te verwijderen */
+    margin-left: 5px; /* Voeg een beetje marge toe aan de linkerkant */
+}
+
+details[open] summary {
+    border-bottom-right-radius: 0; /* Verwijder de border-radius aan de onderkant wanneer geopend */
+    border-bottom-left-radius: 0; /* Verwijder de border-radius aan de onderkant wanneer geopend */
+}
+
+details[open] p {
+    border-top-right-radius: 0; /* Verwijder de border-radius aan de onderkant wanneer geopend */
+    border-top-left-radius: 0; /* Verwijder de border-radius aan de onderkant wanneer geopend */
+}
+```
+
 
 ## Testen
 ### Test Laag 1 
